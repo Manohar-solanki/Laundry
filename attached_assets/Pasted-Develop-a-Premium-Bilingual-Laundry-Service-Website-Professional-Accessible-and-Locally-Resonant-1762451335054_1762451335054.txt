@@ -1,0 +1,79 @@
+Develop a Premium Bilingual Laundry Service Website — Professional, Accessible, and Locally Resonant (English + Hindi)**
+
+**Objective**  
+Create a sophisticated, high-converting website for a local laundry and garment care service that seamlessly serves **both English- and Hindi-speaking audiences** in your region (e.g., Jaipur and surrounding areas). The site must communicate professionalism, reliability, and care—without user accounts, payments, tracking, or admin dashboards—while offering a **smooth language-switching experience**.
+
+---
+
+### **Core Principles**
+- **Inclusivity**: Every visitor should understand services, pricing, and how to book—regardless of language preference.  
+- **Professionalism**: Maintain a clean, premium aesthetic—never cluttered or “dual-language chaotic.”  
+- **Local Trust**: Reflect community values—reliability, respect, and personal service.
+
+---
+
+### **Language Implementation**
+- **Bilingual Toggle**: A clearly visible **language switcher** (top-right corner) labeled:  
+  - **हिंदी / English**  
+  - Toggles the **entire page content instantly** (no redirection or duplicate URLs needed for MVP).  
+- **Content Parity**: All text—headlines, service descriptions, FAQs, forms, buttons—must be **accurately translated** into natural, conversational Hindi (not literal or robotic).  
+  - Example:  
+    - English: *“Schedule a Pickup”*  
+    - Hindi: *“पिकअप शेड्यूल करें”* (or more natural: *“लॉन्ड्री बुक करें”*)  
+- **Form Labels & Placeholders**: Fully bilingual (e.g., “Name / नाम”, “Phone / फ़ोन नंबर”).  
+- **No Mixing**: Avoid Hinglish in core UI. Keep each language version self-contained and fluent.
+
+> 💡 *Preferred Approach*: Build as a **single-page app with JavaScript-based language switching** (JSON-based content bundles) for speed and simplicity—no need for separate URLs or CMS complexity.
+
+---
+
+### **Design & UX (Enhanced for Bilingual Clarity)**
+- **Typography**: Use a font that supports **both Latin and Devanagari scripts** beautifully (e.g., **Poppins** or **Noto Sans**—Google Fonts with Hindi support).  
+- **Layout**: Maintain consistent spacing; Hindi text may be ~20% longer—design with flexible containers.  
+- **Icons**: Reinforce meaning (e.g., 🕒 for timing, 🧺 for laundry)—reducing language dependency.  
+- **Call-to-Action Buttons**: Always clear in the selected language (e.g., *“Submit / जमा करें”*).
+
+---
+
+### **Key Pages (All Fully Bilingual)**
+1. **Homepage**  
+   - Hero headline in selected language  
+   - Trust badges localized (e.g., “100% संतुष्टि की गारंटी”)  
+2. **Services**  
+   - Each service explained simply in both languages  
+   - Use terms familiar locally (e.g., “ड्राई क्लीनिंग” is widely understood; no need to over-translate)  
+3. **Pricing**  
+   - Table or list with bilingual labels (e.g., “Wash & Fold / वॉश एंड फोल्ड”)  
+   - Rupee symbol (₹) universally recognized  
+4. **How It Works**  
+   - Visual steps with minimal text—reinforced by icons  
+5. **Booking Form**  
+   - All fields, placeholders, and button text switch language  
+   - Success message in selected language  
+6. **FAQ & Contact**  
+   - Anticipate questions in both languages (e.g., “क्या आप साड़ियाँ धोते हैं?” / “Do you clean sarees?”)
+
+---
+
+### **Technical Notes**
+- **No backend complexity**: Use static site (HTML/CSS/JS) or lightweight framework (React/Vue) with JSON language files.  
+- **Performance**: Preload both language sets or lazy-load Hindi only when selected.  
+- **SEO**: For now, prioritize **one primary language per visit**. Later, you can add `hreflang` tags if expanding.  
+- **Accessibility**: Screen readers should correctly pronounce Hindi (use proper `lang="hi"` attribute on toggle).
+
+---
+
+### **Why This Works for Your Area**
+- Respects linguistic diversity without alienating either group.  
+- Builds trust with older or non-English-speaking customers who may control household decisions.  
+- Positions your brand as **modern yet rooted**—professional enough for young professionals, familiar enough for local families.
+
+---
+
+### **Optional Cultural Touch (Professional & Subtle)**
+If aligned with your brand (as a Rajasthan-based entrepreneur who values local aesthetics), consider:  
+- A **soft sandstone texture** in the footer or divider lines  
+- **Minimal jaali-inspired pattern** as a background accent (5% opacity)  
+- Use of **terracotta or indigo** as an accent color—nodding to Rajasthani craft, without appearing “thematic”
+
+> Keep it understated—this is a *professional service*, not a tourism site.
